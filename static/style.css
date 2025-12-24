@@ -1,0 +1,101 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.card {
+    width: 75%;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #4f46e5;
+    margin-bottom: 25px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #c7d2fe;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #6366f1;
+}
+
+button {
+    padding: 12px 18px;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(135deg, #6366f1, #3b82f6);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+table {
+    width: 100%;
+    margin-top: 30px;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+th {
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    color: white;
+    padding: 14px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    background: #f8fafc;
+}
+
+tr:nth-child(even) td {
+    background: #eef2ff;
+}
+
+canvas {
+    margin: 30px auto;
+    display: block;
+    max-width: 500px;
+}
+
+a {
+    display: block;
+    margin-top: 25px;
+    text-align: center;
+    color: #ef4444;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
